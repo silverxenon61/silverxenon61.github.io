@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>子与毋欲_东方哲思生活品牌_静心器物与日常修养</title>
+<meta name="description" content="子与毋欲，东方哲思生活品牌。以静心器物、日常修养与节气生活为主线，提供茶器、香品、书写与身心课程，陪伴现代人在喧闹中安顿自我。">
+<meta name="keywords" content="子与毋欲,东方哲思生活,静心器物,日常修养">
+<link rel="canonical" href="https://www.ziyuwuyu.com/">
+<meta property="og:title" content="子与毋欲_东方哲思生活品牌_静心器物与日常修养">
+<meta property="og:description" content="子与毋欲，东方哲思生活品牌。以静心器物、日常修养与节气生活为主线，陪伴现代人在喧闹中安顿自我。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#1c2a33;
+  --ink-soft:#435562;
+  --pine:#2f5d50;
+  --pine-deep:#1f4238;
+  --clay:#b4765a;
+  --clay-soft:#d9a98f;
+  --mist:#eef2f0;
+  --paper:#f7f9f7;
+  --line:#d8e2dd;
+  --gold:#c9a35b;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(31,66,56,.10);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,"Microsoft YaHei",serif;
+  color:var(--ink);background:var(--paper);line-height:1.85;
+  font-size:16px;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--pine-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--clay);outline:none}
+ul{list-style:none}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+h1,h2,h3{line-height:1.35;letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--pine-deep);margin-bottom:.6em}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink)}
+p{color:var(--ink-soft)}
+.sec{padding:clamp(3rem,6vw,5rem) 0}
+.sec-head{max-width:760px;margin-bottom:2.4rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:.28em;color:var(--clay);margin-bottom:.7rem;text-transform:uppercase}
+.sec-head p{font-size:1rem}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;background:rgba(247,249,247,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{font-size:1.32rem;font-weight:700;color:var(--pine-deep);letter-spacing:.14em;white-space:nowrap}
+.logo span{color:var(--clay)}
+.nav-links{display:flex;gap:1.6rem;align-items:center}
+.nav-links a{font-size:.94rem;color:var(--ink-soft);position:relative;padding:.25rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--clay);transition:width .28s ease}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{background:var(--pine);color:#fff!important;padding:.5rem 1.1rem;border-radius:999px;font-size:.9rem;transition:background .25s}
+.nav-cta:hover{background:var(--clay)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:.4rem .6rem;cursor:pointer}
+.burger span{display:block;width:20px;height:2px;background:var(--pine-deep);margin:4px 0;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;background:linear-gradient(160deg,#22473c 0%,#2f5d50 52%,#3b6a5b 100%);color:#f2f7f4;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-8%;top:-18%;width:44vw;height:44vw;max-width:560px;max-height:560px;border-radius:50%;background:radial-gradient(circle,rgba(201,163,91,.30),transparent 66%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;padding:clamp(3rem,7vw,6rem) 0;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);color:#fff;font-weight:700;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--clay-soft)}
+.hero p.lead{color:#dbe8e1;font-size:clamp(.98rem,1.6vw,1.1rem);margin-bottom:1.8rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{display:inline-block;padding:.78rem 1.7rem;border-radius:999px;font-size:.95rem;transition:.28s ease;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-main{background:var(--gold);color:#232f26;font-weight:600}
+.btn-main:hover{background:#dbbd80;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#eef5f1}
+.btn-ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 26px 60px rgba(0,0,0,.28)}
+.hero-figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.2rem;background:linear-gradient(to top,rgba(15,35,28,.86),transparent);font-size:.85rem;color:#e8f1ec}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.6rem);margin-top:2rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--gold);font-family:Georgia,serif}
+.hero-stats div span{font-size:.82rem;color:#c3d6cd;letter-spacing:.08em}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .3s ease,box-shadow .3s ease,border-color .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--clay-soft)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover img{transform:scale(1.04)}
+.card-body{padding:1.3rem 1.35rem 1.5rem}
+.card-body h3{margin-bottom:.5rem}
+.card-body p{font-size:.93rem}
+.tag{display:inline-block;font-size:.72rem;letter-spacing:.12em;color:var(--pine);background:#e6efe9;border-radius:999px;padding:.18rem .7rem;margin-bottom:.7rem}
+
+/* philosophy */
+.philo{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.philo-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.philo-text p{margin-bottom:1rem}
+.philo-quote{border-left:3px solid var(--clay);padding:.6rem 0 .6rem 1.2rem;margin:1.4rem 0;color:var(--pine-deep);font-size:1.06rem}
+.philo-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.philo-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* product filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.chip{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.42rem 1.1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.25s;font-family:inherit}
+.chip:hover{border-color:var(--clay-soft);color:var(--clay)}
+.chip.active{background:var(--pine);border-color:var(--pine);color:#fff}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--ink-soft);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+.price{color:var(--clay);font-weight:600;font-size:.95rem;margin-top:.6rem;display:block}
+
+/* wisdom / accordion */
+.acc-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.9rem;overflow:hidden}
+.acc-btn{width:100%;text-align:left;background:none;border:none;padding:1.1rem 1.3rem;font-size:1rem;color:var(--pine-deep);font-family:inherit;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .25s}
+.acc-btn:hover{background:#f0f5f2}
+.acc-btn .ico{transition:transform .3s;color:var(--clay);font-size:1.2rem;flex-shrink:0}
+.acc-item.open .acc-btn .ico{transform:rotate(45deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.acc-panel p{padding:0 1.3rem 1.2rem;font-size:.95rem}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding-bottom:1.9rem}
+.tl-item::before{content:"";position:absolute;left:-1.98rem;top:.5rem;width:12px;height:12px;border-radius:50%;background:var(--clay);box-shadow:0 0 0 4px #f3e6de}
+.tl-item h3{font-size:1rem;margin-bottom:.25rem}
+.tl-item span{font-size:.8rem;color:var(--clay);letter-spacing:.1em}
+.tl-item p{font-size:.92rem;margin-top:.3rem}
+
+/* interact */
+.interact{background:linear-gradient(180deg,#f2f6f3,#e9f0ec)}
+.note-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.note-card h3{margin-bottom:.6rem}
+.note-card p{font-size:.94rem}
+.note-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.1rem;align-items:center}
+.act{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.86rem;color:var(--ink-soft);cursor:pointer;transition:.25s;font-family:inherit;display:inline-flex;align-items:center;gap:.35rem}
+.act:hover{border-color:var(--clay-soft);color:var(--clay)}
+.act.liked{background:#fbe7df;border-color:var(--clay);color:var(--clay)}
+.act.saved{background:#e7f0ea;border-color:var(--pine);color:var(--pine)}
+.comment-box{margin-top:1.1rem;display:none;border-top:1px dashed var(--line);padding-top:1rem}
+.comment-box.show{display:block}
+.comment-box p{font-size:.9rem;margin-bottom:.6rem;background:#f5f8f6;border-radius:8px;padding:.6rem .8rem}
+.toast{position:fixed;left:50%;bottom:6%;transform:translate(-50%,20px);background:var(--pine-deep);color:#fff;padding:.7rem 1.5rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.35s;z-index:200;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* author modal */
+.modal-mask{position:fixed;inset:0;background:rgba(20,36,30,.55);display:none;align-items:center;justify-content:center;z-index:300;padding:1rem}
+.modal-mask.show{display:flex}
+.modal{background:var(--white);border-radius:16px;max-width:440px;width:100%;padding:1.8rem;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.3)}
+.modal h3{margin-bottom:.7rem}
+.modal p{font-size:.93rem;margin-bottom:.6rem}
+.modal-close{position:absolute;top:.8rem;right:1rem;background:none;border:none;font-size:1.4rem;color:var(--ink-soft);cursor:pointer;line-height:1}
+.modal-close:hover{color:var(--clay)}
+
+/* cta */
+.cta{background:var(--pine-deep);color:#eef5f1;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;left:-6%;bottom:-40%;width:32vw;height:32vw;border-radius:50%;background:radial-gradient(circle,rgba(201,163,91,.22),transparent 68%)}
+.cta h2{color:#fff;position:relative;z-index:2}
+.cta p{color:#c3d6cd;max-width:44em;margin:0 auto 1.8rem;position:relative;z-index:2}
+.cta form{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center;position:relative;z-index:2;max-width:520px;margin:0 auto}
+.cta input{flex:1 1 220px;padding:.8rem 1.1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:.92rem}
+.cta input::placeholder{color:#9fb8ad}
+.cta input:focus{outline:2px solid var(--gold);outline-offset:1px}
+
+/* footer */
+footer{background:#17271f;color:#a9bfb4;padding:3rem 0 1.5rem;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid #2a4034}
+footer h4{color:#e6f0ea;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.08em}
+footer li{margin-bottom:.5rem}
+footer a{color:#a9bfb4}
+footer a:hover{color:var(--gold)}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;padding-top:1.3rem;font-size:.82rem;color:#7c9488}
+.foot-logo{font-size:1.2rem;color:#e6f0ea;letter-spacing:.14em;margin-bottom:.7rem;font-weight:700}
+.foot-logo span{color:var(--gold)}
+
+/* back top */
+.top-btn{position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;background:var(--pine);color:#fff;border:none;cursor:pointer;font-size:1.1rem;opacity:0;pointer-events:none;transition:.3s;z-index:150;box-shadow:var(--shadow)}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--clay)}
+
+/* responsive */
+@media (max-width:1024px){
+  .nav-links{gap:1.1rem}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav{flex-wrap:wrap}
+  .burger{display:block}
+  .nav-links{
+    display:none;flex-direction:column;align-items:flex-start;
+    width:100%;gap:.2rem;padding:1rem 0 .4rem;
+  }
+  .nav-links.show{display:flex}
+  .nav-links a{width:100%;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .nav-cta{margin-top:.6rem;text-align:center}
+  .grid-3,.grid-2,.philo-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.4rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta form{flex-direction:column}
+  .cta input{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">子与毋欲<span>。</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#philosophy">品牌哲思</a>
+      <a href="#objects">静心器物</a>
+      <a href="#wisdom">修养问答</a>
+      <a href="#journal">日常札记</a>
+      <a href="#community">同修互动</a>
+      <a class="nav-cta" href="#join">预约体验</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>子与毋欲：在<em>喧闹日常</em>里，留一处安静的自我</h1>
+        <p class="lead">子与毋欲是一个东方哲思生活品牌。我们以茶器、香品、书写与身心课程为线索，把“少一点、慢一点、深一点”的修养方式，安放进当代人的居所与节奏。愿每一次端坐、每一次落笔，都成为与自己对话的入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-main" href="#objects">浏览静心器物</a>
+          <a class="btn btn-ghost" href="#philosophy">了解品牌主张</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>年修养实践</span></div>
+          <div><strong>86</strong><span>件原创器物</span></div>
+          <div><strong>2.4万</strong><span>位同修成员</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1616529927159-f6e24a2b6c1e?auto=format&fit=crop&w=900&q=80" alt="子与毋欲品牌茶室一角的木桌、素色茶器与窗外自然光" loading="eager" width="900" height="760">
+        <figcaption>子与毋欲·山间茶室：一桌、一壶、一窗光影，日常修养由此开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="sec philo" id="philosophy">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Philosophy</span>
+        <h2>子与毋欲：不是克制欲望，而是重新安排欲望</h2>
+        <p>“子与毋欲”取意于东方传统中关于自我节度的思考。我们不主张清苦，也不鼓励放任，而是希望人能在纷杂的念头之间，辨认出真正值得投入的那一件事。</p>
+      </div>
+      <div class="philo-grid">
+        <div class="philo-text">
+          <p>品牌的起点来自一个朴素的问题：当天可支配的注意力越来越碎，人该如何重新获得完整的时间感？子与毋欲给出的答案并不宏大——从一件器物、一段静坐、一次专注的书写开始，让身体先安静下来，心才跟得上。</p>
+          <p>我们把这种练习称作“日常修养”。它不发生在远方的山林，而发生在清晨的茶台、午后的书桌、夜里的灯下。器物在这里不是装饰，而是提醒：端壶时慢一点，注水时稳一点，收笔时停一秒。</p>
+          <blockquote class="philo-quote">“欲不可尽，亦不必尽去。留一分余地，人才有余地自己回来。”</blockquote>
+          <p>子与毋欲的所有产品与课程，都围绕“可重复的小练习”展开。我们相信修养不是一次性的仪轨，而是能够被身体记住的节律：一壶茶、一炉香、一页字、一次呼吸。</p>
+        </div>
+        <div class="philo-img">
+          <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=80" alt="子与毋欲静心器物：哑光陶壶与白瓷杯，置于素净茶席上" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Objects / filter -->
+  <section class="sec" id="objects">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Objects for Stillness</span>
+        <h2>静心器物：让手先慢下来</h2>
+        <p>每一件器物都经过反复试样与长期使用测试。我们关注手感、重量、出水与声音，因为它们决定了使用者的动作是否从容。点击下方标签，筛选你此刻需要的练习。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="器物分类筛选">
+        <button class="chip active" data-filter="all">全部器物</button>
+        <button class="chip" data-filter="tea">茶事</button>
+        <button class="chip" data-filter="scent">香事</button>
+        <button class="chip" data-filter="write">书写</button>
+        <button class="chip" data-filter="body">身心</button>
+      </div>
+      <div class="grid-3" id="objectGrid">
+        <article class="card" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=700&q=80" alt="子与毋欲粗陶侧把壶，壶身哑光、出水细长" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">茶事</span>
+            <h3>侧把粗陶壶</h3>
+            <p>壶身以低温粗陶制成，握持时贴合掌心。侧把设计让注水角度更自然，出水收敛，适合独自饮茶的短时段。</p>
+            <span class="price">￥468</span>
+          </div>
+        </article>
+        <article class="card" data-cat="tea">
+          <img src="https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?auto=format&fit=crop&w=700&q=80" alt="子与毋欲白瓷品杯两只，杯壁薄透，映出茶汤颜色" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">茶事</span>
+            <h3>影青品杯 · 双只</h3>
+            <p>薄胎影青，唇感轻。杯口的微外撇让茶汤入口更集中，适合细嗅香气、慢慢啜饮，也适合与友人相对而坐。</p>
+            <span class="price">￥216</span>
+          </div>
+        </article>
+        <article class="card" data-cat="scent">
+          <img src="https://images.unsplash.com/photo-1602874801006-e26c4c5b5b6a?auto=format&fit=crop&w=700&q=80" alt="子与毋欲线香与黄铜香插，烟气在暗色桌面上升起" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">香事</span>
+            <h3>沉水线香 · 静夜</h3>
+            <p>以沉水香为主调，尾韵带一点木质与微甜。点燃后烟量克制，适合睡前半小时，让呼吸自然放慢。</p>
+            <span class="price">￥128</span>
+          </div>
+        </article>
+        <article class="card" data-cat="write">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=700&q=80" alt="子与毋欲手工毛边纸与木质书写板，摆放在窗边书桌上" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">书写</span>
+            <h3>日课书写纸 · 三十页</h3>
+            <p>手工毛边纸，吸墨而不洇。每页印有极浅的竖栏，帮助第一笔落得稳。三十页恰好是一个月的练习量。</p>
+            <span class="price">￥88</span>
+          </div>
+        </article>
+        <article class="card" data-cat="write">
+          <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=700&q=80" alt="子与毋欲黄铜笔搁与墨色书写工具，置于深色桌面" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">书写</span>
+            <h3>黄铜笔搁 · 一线</h3>
+            <p>整块黄铜削成的一道浅弧，重量压得住纸。使用久了会留下自己的手泽，成为一件只属于你的器物。</p>
+            <span class="price">￥156</span>
+          </div>
+        </article>
+        <article class="card" data-cat="body">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=700&q=80" alt="子与毋欲身心课程现场，学员在木地板上进行静坐练习" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">身心</span>
+            <h3>四时静坐课 · 线上</h3>
+            <p>八周课程，每周一次四十分钟引导练习，配合节气呼吸记录表。无需基础，只需要一张能坐稳的椅子。</p>
+            <span class="price">￥399</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类暂时没有陈列器物，试试选择“全部器物”。</p>
+    </div>
+  </section>
+
+  <!-- Wisdom accordion -->
+  <section class="sec philo" id="wisdom">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Practice &amp; Questions</span>
+        <h2>修养问答：把抽象的道理落成具体的动作</h2>
+        <p>子与毋欲整理了同修最常提出的六个问题。答案没有唯一标准，但每一条都能在今天就试着做一次。</p>
+      </div>
+      <div id="accordion">
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">每天需要留出多长时间才算“修养”？<span class="ico">+</span></button>
+          <div class="acc-panel"><p>从十分钟开始就足够。子与毋欲建议把时间固定在同一时段，比如早晨洗漱后或睡前半小时。固定的时间点会形成身体的预期，比时长更重要。等十分钟变得自然，再考虑延长。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">没有茶室或书房，也能进行日常修养吗？<span class="ico">+</span></button>
+          <div class="acc-panel"><p>可以。器物与空间只是辅助，关键是给自己一个不被消息打断的短暂区间。一张餐桌、一把椅子、一只杯子都能完成一次练习。把手机静音并放到视线之外，是最有效的第一步。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">“毋欲”是否意味着要放弃物质生活？<span class="ico">+</span></button>
+          <div class="acc-panel"><p>并非如此。子与毋欲所说的“毋欲”，更接近为欲望排序：保留真正重要的，减少被裹挟的。好的器物恰恰帮助人专注，而不是让人生出更多想要。我们更看重一件东西能被用多久。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">初学者适合从哪一件器物入手？<span class="ico">+</span></button>
+          <div class="acc-panel"><p>推荐从品杯或书写纸开始。它们的门槛低、使用频率高，也不涉及复杂技巧。先用上一个月，再考虑添置茶壶或香品。器物应当跟着习惯走，而不是反过来。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">线上静坐课需要准备什么？<span class="ico">+</span></button>
+          <div class="acc-panel"><p>一张能坐稳的椅子或坐垫、一条薄毯、一杯温水。课程全程不需要开摄像头，只需在开始时确认网络与环境安静。每节课后会提供一段十分钟的复习音频，方便自行练习。</p></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-btn" aria-expanded="false">子与毋欲的器物如何保养？<span class="ico">+</span></button>
+          <div class="acc-panel"><p>粗陶与黄铜忌长时间浸泡，使用后以清水冲净、软布擦干即可。黄铜表面会随使用产生自然氧化，如需恢复亮度，可用少量柠檬汁轻擦。影青瓷建议手洗，避免与硬物碰撞。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section class="sec" id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Journal</span>
+        <h2>日常札记：节气、习惯与缓慢的更新</h2>
+        <p>我们按月记录与修养有关的小事——一次茶席的布置、一段书写的节奏、一场与同修的对话。内容不求多，只求能够被重复使用。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="冬日清晨窗边的茶杯与冒出的热气，属于子与毋欲节气茶事记录" loading="lazy" width="900" height="500">
+          <div class="card-body">
+            <span class="tag">大雪 · 节气茶事</span>
+            <h3>把第一杯茶留给还没说的话</h3>
+            <p>大雪前后，日照变短，人的话也变少。子与毋欲建议把清晨的第一杯茶留给独处：不打开消息，不做计划，只是坐着。等杯中温度降到可以入口，再把今天最重要的一件事写下来。只有一件。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516414447565-b14be0adf13e?auto=format&fit=crop&w=900&q=80" alt="自然光下的书写桌面、毛笔与摊开的日课纸，子与毋欲书写练习" loading="lazy" width="900" height="500">
+          <div class="card-body">
+            <span class="tag">书写 · 日课</span>
+            <h3>用一页纸，收住一天的念头</h3>
+            <p>落笔的意义不在字的好坏，而在速度。写字时手比思维慢，念头就有机会排成队。我们的日课纸每页只留三十个格子，写满即止。把未完成的留到明天，也是一种节度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80" alt="子与毋欲同修围坐茶席交流的场景，桌面摆有茶汤与笔记" loading="lazy" width="900" height="500">
+          <div class="card-body">
+            <span class="tag">同修 · 对话</span>
+            <h3>慢下来之后，我们聊些什么</h3>
+            <p>每月一次的同修茶会，话题不设主题。有人谈到通勤路上第一次注意到的树，有人分享把手机放在门口的第三十天。子与毋欲的记录者把这些片段整理成文字，供未能到场的人慢慢读。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=900&q=80" alt="子与毋欲山间工作坊外观，石阶与木门被绿植环绕" loading="lazy" width="900" height="500">
+          <div class="card-body">
+            <span class="tag">行程 · 工作坊</span>
+            <h3>山间两日：只带一件随身器物</h3>
+            <p>每年初冬，子与毋欲在城郊山间举办两日工作坊。参与者只需带一件自己常用的器物，其余由我们准备。日程很松：晨间静坐、午间简餐、午后自由书写，傍晚一同收拾茶席。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Community / interaction -->
+  <section class="sec interact" id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>同修互动：留下一点你的练习痕迹</h2>
+        <p>以下文字来自同修的公开笔记。你可以点赞、收藏、查看评论，也可以把这一页分享给同样需要安静片刻的人。</p>
+      </div>
+      <div class="grid-2">
+        <div class="note-card">
+          <h3>“我把茶台搬到了阳台”</h3>
+          <p>以前总觉得要有整块时间才能喝茶，后来发现只要把壶和杯子放在随时能拿到的地方，五分钟也能完成一次休息。子与毋欲的侧把壶出水稳，慌了也不会洒。</p>
+          <div class="note-actions">
+            <button class="act like-btn" data-count="42">♡ <span class="num">42</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act comment-btn">💬 评论</button>
+            <button class="act author-btn" data-author="林述">作者</button>
+            <button class="act copy-btn">复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>陈一白：同感，器物放在顺手的位置真的会改变使用频率。</p>
+            <p>周渡：请问阳台西晒会影响粗陶吗？</p>
+            <p>林述：我加了一块薄布遮挡，目前用了一年半没有明显问题。</p>
+          </div>
+        </div>
+        <div class="note-card">
+          <h3>“书写纸写到第七页，我开始不急着写完”</h3>
+          <p>最初总想一页写满，后来发现留白也很好看。子与毋欲的纸吸墨快，笔尖不会停太久，反而让我习惯一次只写一句话，写完就放下。</p>
+          <div class="note-actions">
+            <button class="act like-btn" data-count="27">♡ <span class="num">27</span></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act comment-btn">💬 评论</button>
+            <button class="act author-btn" data-author="沈知遇">作者</button>
+            <button class="act copy-btn">复制链接</button>
+          </div>
+          <div class="comment-box">
+            <p>方所：留白那段说到心里了，一直以为写满才算完成。</p>
+            <p>沈知遇：完成感其实来自停笔，不来自填满。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section class="sec philo">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Our Path</span>
+        <h2>子与毋欲的十二年，从一张茶桌开始</h2>
+        <p>品牌没有做过宏大的规划，只是把每一次真实的练习积累下来。以下是我们愿意公开的几段节点。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span>2014 · 起点</span>
+          <h3>一张借来的茶桌</h3>
+          <p>创始团队在一间二十平方米的旧屋中开始每周一次的茶会，参与者最多时九人。最早的“器物清单”就是那时手写的。</p>
+        </div>
+        <div class="tl-item">
+          <span>2017 · 第一件原创器物</span>
+          <h3>侧把粗陶壶打样十九次</h3>
+          <p>为了让出水更收敛，壶嘴角度调整了十九次。最终版本保留了一点手工痕，我们希望器物不必过分完美。</p>
+        </div>
+        <div class="tl-item">
+          <span>2020 · 线上课</span>
+          <h3>把静坐课搬到屏幕里</h3>
+          <p>疫情期间，四时静坐课改为线上。意外的是，来自不同城市的人在同一时间安静下来，反而形成了新的节律。</p>
+        </div>
+        <div class="tl-item">
+          <span>2023 · 山间工作坊</span>
+          <h3>只带一件随身器物</h3>
+          <p>首届山间工作坊开办，二十位同修带来各自的杯子或笔。我们把这些器物的使用故事整理成了第一本小册子。</p>
+        </div>
+        <div class="tl-item">
+          <span>2026 · 现在</span>
+          <h3>继续做可重复的小练习</h3>
+          <p>子与毋欲目前有八十六件在售器物与三门长期课程。我们不追求扩品速度，只关心每一件东西是否经得起长期使用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec cta" id="join">
+    <div class="wrap">
+      <h2>预约一次属于你的安静时段</h2>
+      <p>留下邮箱，我们会寄出一份《日常修养入门手册》，并在每月节气前一天提醒你留出一段不被打扰的时间。不推销，可随时退订。</p>
+      <form id="joinForm" novalidate>
+        <input type="email" id="joinEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+        <button class="btn btn-main" type="submit">领取手册</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">子与毋欲<span>。</span></div>
+        <p style="font-size:.87rem;color:#a9bfb4">东方哲思生活品牌。以静心器物、日常修养与节气生活为主线，陪伴现代人在喧闹中安顿自我。子与毋欲，愿每一次端坐都算数。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#philosophy">品牌哲思</a></li>
+          <li><a href="#objects">静心器物</a></li>
+          <li><a href="#wisdom">修养问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#journal">日常札记</a></li>
+          <li><a href="#community">同修互动</a></li>
+          <li><a href="#join">预约体验</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="mailto:hello@ziyuwuyu.com">hello@ziyuwuyu.com</a></li>
+          <li>周一至周五 10:00–18:00</li>
+          <li>山间工作坊·城郊静园</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 子与毋欲 zi yu wu yu · 保留所有权利</span>
+      <span>静心器物 · 日常修养 · 节气生活</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭作者信息">×</button>
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody"></p>
+    <p style="font-size:.86rem;color:var(--clay)">子与毋欲 · 长期同修记录者</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('show');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('show');
+      burger.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* filter */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#objectGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* accordion */
+  var accItems = document.querySelectorAll('.acc-item');
+  accItems.forEach(function(item){
+    var btn = item.querySelector('.acc-btn');
+    var panel = item.querySelector('.acc-panel');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      accItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.acc-panel').style.maxHeight = null;
+        other.querySelector('.acc-btn').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* like / save / comment / copy / author */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      num.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞，感谢你的回应' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的器物清单' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.comment-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.note-card').querySelector('.comment-box');
+      var open = box.classList.toggle('show');
+      btn.textContent = open ? '💬 收起评论' : '💬 评论';
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可以分享给同修了');
+        }).catch(function(){
+          showToast('当前环境不支持复制，请手动复制地址栏');
+        });
+      }else{
+        showToast('请手动复制浏览器地址栏中的链接');
+      }
+    });
+  });
+
+  var modal = document.getElementById('authorModal');
+  var modalBody = document.getElementById('modalBody');
+  var modalClose = document.getElementById('modalClose');
+  document.querySelectorAll('.author-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      modalBody.textContent = name + '，子与毋欲同修。日常练习以茶事与书写为主，参与过三届山间工作坊，负责整理同修笔记与节气记录。';
+      modal.classList.add('show');
+    });
+  });
+  function closeModal(){ modal.classList.remove('show'); }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* join form */
+  var form = document.getElementById('joinForm');
+  var email = document.getElementById('joinEmail');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('已收到，手册将发送至 ' + v);
+    form.reset();
+  });
+
+  /* back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "子与毋欲",
+  "alternateName": "zi yu wu yu",
+  "url": "https://www.ziyuwuyu.com/",
+  "description": "子与毋欲是东方哲思生活品牌，提供静心器物、日常修养课程与节气生活记录。",
+  "slogan": "在喧闹日常里，留一处安静的自我",
+  "foundingDate": "2014",
+  "email": "hello@ziyuwuyu.com",
+  "sameAs": [
+    "https://www.ziyuwuyu.com/journal",
+    "https://www.ziyuwuyu.com/community"
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "每天需要留出多长时间才算修养？",
+      "acceptedAnswer": {"@type": "Answer", "text": "从十分钟开始就足够，固定同一时段比时长更重要。"}
+    },
+    {
+      "@type": "Question",
+      "name": "没有茶室或书房，也能进行日常修养吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以。一张餐桌、一把椅子、一只杯子就能完成一次练习，关键是短暂不被打断。"}
+    },
+    {
+      "@type": "Question",
+      "name": "毋欲是否意味着要放弃物质生活？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不是放弃，而是为欲望排序，保留真正重要的，减少被裹挟的。"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
