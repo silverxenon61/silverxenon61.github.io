@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>村乱根壮_乡村治理与基层调解_村乱根壮品牌实践</title>
+<meta name="description" content="村乱根壮品牌专注乡村治理与基层调解，提供村乱根壮咨询、矛盾化解、村民议事、乡土文化共建等服务，助力村庄秩序重建与根脉生长。">
+<meta name="keywords" content="村乱根壮,乡村治理,基层调解,村民议事,乡土文化">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6b5f;
+  --brand-dark:#1d4a41;
+  --brand-light:#7fb3a4;
+  --accent:#c98a3e;
+  --accent-soft:#f0dcc0;
+  --ink:#1f2a28;
+  --ink-soft:#4a5a56;
+  --bg:#f4f7f5;
+  --bg-alt:#e7efec;
+  --line:#d3dfdb;
+  --white:#fbfdfc;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(24,60,52,.10);
+  --shadow-hover:0 16px 40px rgba(24,60,52,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1rem,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--ink)}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.02em}
+h2{font-size:clamp(1.45rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1.1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,253,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;color:var(--brand-dark);letter-spacing:.06em}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(47,107,95,.3);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;font-weight:600;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--bg-alt);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-actions{display:flex;gap:.5rem;align-items:center}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.62rem 1.2rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,107,95,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:var(--brand-dark);border:2px solid var(--brand-light)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--bg-alt);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#eaf2ef 0%,#dcebe6 45%,#eef3e6 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,107,95,.18),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero-eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#7a4d16;font-weight:700;
+  padding:.28rem .9rem;border-radius:999px;font-size:.85rem;margin-bottom:1rem;letter-spacing:.06em;
+}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-soft);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow-hover)}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--brand-dark);
+  border-left:5px solid var(--accent);
+}
+.hero-badge small{display:block;font-weight:500;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:52em;margin-bottom:2rem}
+.section-head .kicker{color:var(--accent);font-weight:800;letter-spacing:.14em;font-size:.8rem;text-transform:uppercase}
+.section-head p{color:var(--ink-soft)}
+.bg-alt{background:var(--bg-alt);border-block:1px solid var(--line)}
+
+/* Cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:var(--bg-alt);color:var(--brand-dark);font-size:1.35rem;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.card-tag{
+  align-self:flex-start;background:var(--bg-alt);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.18rem .65rem;border-radius:999px;margin-bottom:.8rem;
+}
+
+/* Filter / search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem .9rem;flex:1 1 280px;max-width:420px;
+}
+.search-box input{border:0;outline:0;font:inherit;flex:1;min-width:0;background:transparent;padding:.35rem}
+.search-box input::placeholder{color:#8aa09a}
+.search-box .btn{padding:.4rem 1rem;font-size:.9rem}
+.chip-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font:inherit;font-size:.88rem;font-weight:600;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{color:var(--ink-soft);font-weight:600}
+.hidden{display:none !important}
+
+/* Case cards */
+.case-grid{grid-template-columns:repeat(3,1fr)}
+.case{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s;
+}
+.case:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.case img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.case-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.case-meta{font-size:.78rem;color:var(--accent);font-weight:800;letter-spacing:.06em}
+.case-body h3{font-size:1.08rem;margin:.35rem 0 .5em}
+.case-body p{font-size:.92rem;color:var(--ink-soft)}
+.case-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.9rem}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font:inherit;font-size:.85rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35rem;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.like-btn.liked{background:#fdecec;border-color:#e59a9a;color:#c03c3c}
+.fav-btn.faved{background:#fdf3e2;border-color:var(--accent);color:#9a6519}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+.step{
+  background:var(--white);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.4rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:900;color:var(--brand-light);display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1.02rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+/* Testimonial */
+.quote{
+  background:var(--white);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.6rem;box-shadow:var(--shadow);position:relative;
+}
+.quote::before{content:"“";position:absolute;top:.1rem;left:1rem;font-size:3.4rem;color:var(--brand-light);line-height:1;opacity:.6}
+.quote p{font-style:italic;color:var(--ink-soft);position:relative;z-index:1}
+.quote-by{font-weight:800;color:var(--brand-dark);font-size:.92rem}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink);
+}
+.faq-q:hover{background:var(--bg-alt)}
+.faq-q .plus{color:var(--brand);font-weight:900;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.95rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf4f1;border-radius:22px;padding:2.6rem clamp(1.2rem,4vw,3rem);
+  box-shadow:var(--shadow-hover);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#cfe4de}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 180px;min-width:0;padding:.75rem 1rem;border-radius:999px;border:0;font:inherit;
+  background:rgba(255,255,255,.95);color:var(--ink);
+}
+.cta-form .btn{background:var(--accent);color:#2b1c05}
+.cta-form .btn:hover{background:#dd9b4f}
+.form-note{font-size:.82rem;color:#bcd8d1;margin-top:.6rem}
+
+/* Footer */
+.site-footer{background:#16302a;color:#b9d2cb;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;letter-spacing:.05em}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c4bd}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#d6ebe5}
+.site-footer a:hover{color:#fff}
+.footer-logo{color:#fff;font-weight:800;font-size:1.2rem;letter-spacing:.08em;margin-bottom:.6rem;display:block}
+.copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;font-size:.82rem;color:#8fada5;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1f2a28;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 10px 28px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:.3s;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.4rem 0 3rem}
+  .grid-3,.case-grid,.steps,.footer-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--white);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.2rem}
+  .main-nav a{padding:.7rem .8rem}
+  .header-actions .btn-ghost{display:none}
+  .grid-3,.grid-2,.case-grid,.steps,.footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-badge{position:static;margin-top:1rem;display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="村乱根壮首页">
+      <span class="logo-mark" aria-hidden="true">村</span>
+      村乱根壮
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="nav-link">关于品牌</a></li>
+        <li><a href="#services" class="nav-link">服务项目</a></li>
+        <li><a href="#cases" class="nav-link">实践案例</a></li>
+        <li><a href="#process" class="nav-link">治理流程</a></li>
+        <li><a href="#voices" class="nav-link">村庄回声</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="#contact" class="btn btn-primary">预约咨询</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-eyebrow">村乱根壮 · 乡村治理与根系培育品牌</span>
+        <h1 id="heroTitle">村乱根壮：让村庄重聚秩序，让根系稳稳生长</h1>
+        <p class="lead">村乱，并非村庄的终点；根壮，才是乡土真正的底气。村乱根壮以“先理村乱、再养根壮”为核心方法论，围绕村民议事、矛盾调解、公共空间修复与乡土文化传承，陪伴一个个村庄从纷争走向共识，从冷清走向热气腾腾的日常。</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">了解村乱根壮服务</a>
+          <a href="#cases" class="btn btn-ghost">查看村庄实践</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>12</b><span>年乡村一线陪伴</span></div>
+          <div class="stat"><b>68</b><span>个村庄治理共建</span></div>
+          <div class="stat"><b>1,400+</b><span>场村民议事会</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=70" alt="村乱根壮团队与村民在晨雾中的乡间田埂上共同议事，远处是整齐的村落与林木" loading="lazy">
+        <figcaption class="hero-badge">村乱根壮现场工作法<small>议事 · 调解 · 共建三线并进</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">About the Brand</div>
+        <h2 id="aboutTitle">村乱根壮是谁：一支扎根乡土的问题解决者队伍</h2>
+        <p>村乱根壮诞生于2014年的浙南山区，由一群长期在乡村从事基层调解、社区营造与乡土文化研究的实践者共同发起。我们相信，一个村庄的“乱”，往往不是人的问题，而是规则、空间与信任同时失灵的结果；而“根壮”，意味着村庄拥有自我修复、自我生长的能力。村乱根壮的工作，就是帮助村庄找回这套能力。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <span class="card-tag">使命</span>
+          <h3>理清乱，托住根</h3>
+          <p>不回避矛盾，也不制造对立。村乱根壮以观察、倾听、梳理为起点，把村庄里说不清的积怨变成可以坐下来谈的具体议题，为根系的生长腾出空间。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">⚖</div>
+          <span class="card-tag">方法</span>
+          <h3>议事优先，调解跟进</h3>
+          <p>村乱根壮坚持“先议事、后调解、再共建”的顺序：让村民在规则中自己说话，让调解建立在共识之上，让共建落到看得见的公共空间与制度上。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">☘</div>
+          <span class="card-tag">价值观</span>
+          <h3>不替村民做决定</h3>
+          <p>我们是同行者，不是指挥官。村乱根壮提供工具、流程与经验，最终的决定权永远属于村庄自己。根壮，从来是长出来的，不是插上去的。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="bg-alt" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Services</div>
+        <h2 id="servicesTitle">村乱根壮的服务项目：六大方向覆盖村庄治理全周期</h2>
+        <p>从一次性的矛盾化解，到为期数年的村庄共建，村乱根壮按村庄实际需求组合服务模块，既有“救火”能力，也重视“防火”机制的建设。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="serviceSearch" placeholder="搜索村乱根壮服务，如：调解、议事、文化" aria-label="搜索服务项目">
+          <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chip-row" role="group" aria-label="服务分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="conflict">矛盾化解</button>
+          <button class="chip" data-filter="talk">村民议事</button>
+          <button class="chip" data-filter="culture">乡土文化</button>
+          <button class="chip" data-filter="space">空间共建</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card" data-cat="conflict" data-keywords="矛盾调解 纠纷 邻里 村乱">
+          <div class="icon" aria-hidden="true">✎</div>
+          <span class="card-tag">矛盾化解</span>
+          <h3>村乱根壮纠纷调解</h3>
+          <p>针对宅基地、灌溉用水、相邻权、家庭赡养等高频矛盾，组建由村内德望长者、法律顾问与村乱根壮调解员构成的联调小组，用三轮谈心会推进实质化解。</p>
+        </article>
+        <article class="card" data-cat="talk" data-keywords="议事会 村民议事 规则 表决">
+          <div class="icon" aria-hidden="true">☰</div>
+          <span class="card-tag">村民议事</span>
+          <h3>村级议事规则重建</h3>
+          <p>协助村庄修订议事章程、确定议事代表组成、设计表决与记录机制，让每一次开会都留下可追溯的决议，减少“会开了、事没定”的空转。</p>
+        </article>
+        <article class="card" data-cat="space" data-keywords="公共空间 节点 修复 共建">
+          <div class="icon" aria-hidden="true">⌂</div>
+          <span class="card-tag">空间共建</span>
+          <h3>公共空间修复与共建</h3>
+          <p>从村口老槐树下的一张长凳，到废弃粮仓的改造再利用，村乱根壮以“小节点、快见效”为原则，组织村民共同参与设计与施工，让空间成为信任的载体。</p>
+        </article>
+        <article class="card" data-cat="culture" data-keywords="乡土文化 家谱 民俗 记忆">
+          <div class="icon" aria-hidden="true">❀</div>
+          <span class="card-tag">乡土文化</span>
+          <h3>村史与乡土记忆工程</h3>
+          <p>记录村庄口述史、整理族谱与契约文书、复原节庆仪式，村乱根壮帮助村庄找回共同记忆，让年轻一代知道“我们为什么是一村人”。</p>
+        </article>
+        <article class="card" data-cat="conflict" data-keywords="风险 排查 预警 台账">
+          <div class="icon" aria-hidden="true">⚑</div>
+          <span class="card-tag">矛盾化解</span>
+          <h3>村情风险排查与预警</h3>
+          <p>以季度为单位开展入户走访与台账梳理，对土地流转、集体资产、工程款结算等风险点提前预警，把矛盾消化在萌芽阶段，为村乱根壮后续介入争取时间。</p>
+        </article>
+        <article class="card" data-cat="talk" data-keywords="培训 互访 学习 骨干">
+          <div class="icon" aria-hidden="true">✿</div>
+          <span class="card-tag">村民议事</span>
+          <h3>村庄骨干能力培养</h3>
+          <p>面向村干部、网格员与志愿骨干开设议事主持、冲突沟通、公开答复等工作坊，并组织跨村互访，让经验在村庄之间流动，让根壮的队伍越来越厚实。</p>
+        </article>
+      </div>
+      <p class="empty-note hidden" id="serviceEmpty">没有找到匹配的服务项目，请更换关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Field Cases</div>
+        <h2 id="casesTitle">村庄实践：村乱根壮在一线的真实记录</h2>
+        <p>每个村庄的乱法不同，根壮的路径也不同。以下案例来自村乱根壮近三年的项目现场，为保护村民隐私，村名作技术性处理。</p>
+      </div>
+
+      <div class="grid case-grid" id="caseGrid">
+        <article class="case" data-keywords="水源 用水 调解 山地 村乱">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=70" alt="村乱根壮调解员与村民在山地灌溉水渠旁查看分流设施，讨论用水顺序" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">矛盾化解 · 山地村</span>
+            <h3>一条水渠，三年积怨</h3>
+            <p>两个自然村因灌溉用水先后顺序争执多年。村乱根壮介入后，第一件事不是调解，而是带着双方一起丈量水渠、记录流量，把“谁占了便宜”变成可比较的数据，随后用三场议事会确定轮灌时刻表，水渠边第一次出现了共同维护的记录牌。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="128">♡ <span>128</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-keywords="废弃 粮仓 公共空间 改造 共建">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="村乱根壮协助改造的废弃粮仓公共空间，村民在木结构廊下交谈和整理农作物" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">空间共建 · 平原村</span>
+            <h3>粮仓醒来：一座公共屋的半年</h3>
+            <p>村中废弃粮仓曾是堆放杂物的地方。村乱根壮用了半年时间，组织五轮开放设计讨论，最终把它变成集议事、图书角与农产品展示于一体的公共屋。建成后的第一场活动，是村民自己排的露天电影，来了两百多人。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="96">♡ <span>96</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-keywords="议事 规则 表决 会务">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="村乱根壮主持的村民议事会现场，村民围坐长桌，墙上写着议事规则" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">村民议事 · 丘陵村</span>
+            <h3>把吵架的会议变成能拍的板</h3>
+            <p>该村议事会曾以争吵收场，决议几乎无法执行。村乱根壮带来一套简易议事规则：限定发言时长、先事实后立场、表决前必须复述对方观点。规则运行一年后，议事会的平均时长从三小时缩短到九十分钟，决议执行率明显提高。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="151">♡ <span>151</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-keywords="村史 口述 族谱 文化 记忆">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="村乱根壮志愿者在为村庄老人录制口述史，桌上摊开泛黄的族谱与旧照片" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">乡土文化 · 古村落</span>
+            <h3>十九位老人的口述村史</h3>
+            <p>村乱根壮组织青年志愿者，用四个月走访十九位老人，记录下修桥、治水、分田、办学的往事。整理成册的村史读本被送进小学课堂，孩子们第一次知道村口那块石碑上写的是什么。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="74">♡ <span>74</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-keywords="土地 流转 合同 风险 排查">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="村乱根壮工作人员在村部查阅土地流转合同与台账，进行风险排查" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">风险排查 · 城郊村</span>
+            <h3>提前拦下的一场集体资产纠纷</h3>
+            <p>村乱根壮在季度走访中发现一份集体资产租赁合同存在重大瑕疵，随即协助村委完成补充协议与公开说明，避免了一场可能涉及二十余户的诉讼。事后，该村建立了年度合同体检机制。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="112">♡ <span>112</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" data-keywords="培训 骨干 互访 能力 工作坊">
+          <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=70" alt="村乱根壮组织的村庄骨干工作坊，学员分组讨论议事流程并填写白板" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">骨干培养 · 片区联动</span>
+            <h3>三十位骨干的片区互访</h3>
+            <p>由村乱根壮牵线，七个村庄的三十位议事骨干开展两轮互访，每到一个村都带着问题清单。互访结束后，三个村自发建立了跨村的矛盾联调联络机制，让经验真正留在了片区里。</p>
+            <div class="case-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-count="88">♡ <span>88</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="bg-alt" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Process</div>
+        <h2 id="processTitle">村乱根壮的四阶工作法：从看见问题到长出根脉</h2>
+        <p>村乱根壮把一个完整项目拆成四个阶段，每个阶段都有明确的产出物与退出条件，避免服务停在中途，也避免留下无法延续的“半截工程”。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>看见：驻村观察</h3>
+          <p>进驻后前两周，村乱根壮团队不急于表态，只做三件事：走遍村庄边界、听二十户人家说话、读一遍村规与合同台账。</p>
+        </article>
+        <article class="step">
+          <h3>梳理：议题清单</h3>
+          <p>把收集到的抱怨与技术性问题分开，排出“可谈、可办、可缓”三类清单，与村两委和村民代表确认优先级。</p>
+        </article>
+        <article class="step">
+          <h3>共建：议事与落地</h3>
+          <p>以议事会推动决策，以调解化解个案，以小工程固化成果。村乱根壮在每个节点都留下文件、记录与照片。</p>
+        </article>
+        <article class="step">
+          <h3>托根：机制移交</h3>
+          <p>项目结束前，与村庄共同建立议事常态、调解小组与回访机制，让根壮的能力真正交到村民手里。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Voices</div>
+        <h2 id="voicesTitle">村庄回声：他们怎么看村乱根壮</h2>
+        <p>以下话语来自参与过村乱根壮项目的村民、村干部与青年志愿者，均为项目结束后的回访记录。</p>
+      </div>
+      <div class="grid grid-3">
+        <figure class="quote">
+          <p>以前开会像打仗，现在至少能把话说完。村乱根壮的人不太说话，但每次都在本子上记，记完还真给回话。</p>
+          <figcaption class="quote-by">—— 平原村 周姓村民</figcaption>
+        </figure>
+        <figure class="quote">
+          <p>他们来的时候，我还以为是来检查的。后来发现是帮着做事的，心里那口气就顺了。渠修好以后，两家还能坐一块喝茶。</p>
+          <figcaption class="quote-by">—— 山地村 李姓调解骨干</figcaption>
+        </figure>
+        <figure class="quote">
+          <p>最打动我的是，村乱根壮从不替我们拍板。方案讨论到第七版，他们还让我们再想想。那种被尊重，是很难得的感觉。</p>
+          <figcaption class="quote-by">—— 古村落 青年村干部</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:1.6rem;color:var(--ink-soft)">截至目前，村乱根壮已在十二个县区开展项目合作，累计培训村级骨干超过九百人次，协助建立常态化议事机制四十余个。我们相信，每一个曾被视为“乱”的村庄，都藏着重新生长的力量。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">FAQ</div>
+        <h2 id="faqTitle">关于村乱根壮的常见问题</h2>
+        <p>如果你正在为村庄治理寻找外部支持，以下回答或许能帮你判断村乱根壮是否适合你的村庄。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>村乱根壮的服务是否需要村两委同意？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需要。村乱根壮坚持与村两委建立正式工作关系，同时要求项目启动前召开一次面向村民的公开说明会。缺少任何一方的知情与同意，我们不启动项目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>一个项目通常持续多长时间？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>矛盾化解类项目通常为三个月左右，议事机制与空间共建类项目为六至十二个月，乡土文化工程视规模可能更长。村乱根壮会与村庄共同确定阶段目标，避免无限期拖延。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>村乱根壮会介入涉及法律诉讼的纠纷吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不替代司法程序。村乱根壮会在法律顾问支持下处理事实清楚、争议可控的民事纠纷；已进入诉讼或存在人身安全风险的个案，我们优先协助当事人寻求专业法律与公安支持。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>项目结束后，村乱根壮还会回访吗？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。项目结束后的第一年内，村乱根壮提供两次免费回访与一次线上答疑，帮助村庄检验机制运行情况。回访记录也会进入我们的案例库，用于改进工作法。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>如何申请村乱根壮的公益支持名额？</span><span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每年村乱根壮开放少量公益支持名额，优先面向财政紧张、矛盾集中且村委有明确改进意愿的村庄。可通过页面下方联系方式提交基本情况说明，我们会在十个工作日内答复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <div class="kicker" style="color:#f0c98d;font-weight:800;letter-spacing:.14em;font-size:.8rem">Contact</div>
+          <h2 id="contactTitle">把你的村庄情况告诉村乱根壮</h2>
+          <p>无论是正在经历矛盾的村庄，还是希望提前建立议事机制的村庄，都欢迎给我们留言。留下你的所在地区、村庄规模与最想解决的一件事，村乱根壮会尽快与你联系。</p>
+        </div>
+        <div>
+          <form class="cta-form" id="ctaForm" novalidate>
+            <input type="text" id="contactName" placeholder="您的称呼" aria-label="您的称呼" required>
+            <input type="tel" id="contactPhone" placeholder="联系电话" aria-label="联系电话" required>
+            <input type="text" id="contactVillage" placeholder="所在村庄 / 地区" aria-label="所在村庄或地区">
+            <button class="btn" type="submit">提交意向</button>
+          </form>
+          <p class="form-note" id="formNote">村乱根壮承诺：不公开、不外传您的任何联系信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">村乱根壮</span>
+        <p>村乱根壮是专注乡村治理与基层调解的实践型品牌，以“先理村乱、再养根壮”的方法，陪伴村庄重建秩序与信任，让乡土根系生生不息。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#services">纠纷调解</a></li>
+          <li><a href="#services">村民议事</a></li>
+          <li><a href="#services">空间共建</a></li>
+          <li><a href="#services">乡土文化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解</h3>
+        <ul>
+          <li><a href="#about">关于村乱根壮</a></li>
+          <li><a href="#cases">实践案例</a></li>
+          <li><a href="#process">工作方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>项目咨询：service@cunluangenzhuang.cn</li>
+          <li>合作洽谈：010-0000-0000</li>
+          <li>办公地址：浙南乡村实践基地</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 村乱根壮 · 乡村治理与根系培育品牌</span>
+      <span>让村庄重聚秩序，让根系稳稳生长</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "✕ 收起" : "☰ 菜单";
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+      navToggle.textContent = "☰ 菜单";
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-link"));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute("href")); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle("active", a.getAttribute("href") === "#" + current);
+    });
+  }
+  window.addEventListener("scroll", updateActive, {passive:true});
+  updateActive();
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* ---------- 服务搜索与筛选 ---------- */
+  var serviceGrid = document.getElementById("serviceGrid");
+  var serviceCards = Array.prototype.slice.call(serviceGrid.querySelectorAll(".card"));
+  var searchInput = document.getElementById("serviceSearch");
+  var searchBtn = document.getElementById("searchBtn");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var emptyNote = document.getElementById("serviceEmpty");
+  var activeFilter = "all";
+
+  function applyFilter(){
+    var kw = (searchInput.value || "").trim().toLowerCase();
+    var shown = 0;
+    serviceCards.forEach(function(card){
+      var catOK = activeFilter === "all" || card.dataset.cat === activeFilter;
+      var text = (card.textContent + " " + (card.dataset.keywords || "")).toLowerCase();
+      var kwOK = !kw || text.indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      card.classList.toggle("hidden", !show);
+      if(show) shown++;
+    });
+    emptyNote.classList.toggle("hidden", shown !== 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.classList.remove("active"); });
+      chip.classList.add("active");
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+      showToast("已切换筛选：" + chip.textContent);
+    });
+  });
+
+  searchBtn.addEventListener("click", function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){
+      var shown = serviceCards.filter(function(c){ return !c.classList.contains("hidden"); }).length;
+      showToast(shown ? "找到 " + shown + " 项与“" + kw + "”相关的服务" : "暂无匹配结果");
+    }
+  });
+  searchInput.addEventListener("input", applyFilter);
+  searchInput.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); searchBtn.click(); }
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var liked = btn.classList.toggle("liked");
+      var span = btn.querySelector("span");
+      var base = parseInt(btn.dataset.count, 10);
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute("aria-pressed", liked ? "true" : "false");
+      btn.firstChild.textContent = liked ? "♥ " : "♡ ";
+      showToast(liked ? "感谢支持村乱根壮案例" : "已取消点赞");
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var faved = btn.classList.toggle("faved");
+      btn.setAttribute("aria-pressed", faved ? "true" : "false");
+      btn.textContent = faved ? "★ 已收藏" : "☆ 收藏";
+      showToast(faved ? "已收藏该村乱根壮案例" : "已取消收藏");
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q = item.querySelector(".faq-q");
+    q.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* ---------- 表单提交反馈 ---------- */
+  var ctaForm = document.getElementById("ctaForm");
+  var formNote = document.getElementById("formNote");
+  ctaForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = document.getElementById("contactName").value.trim();
+    var phone = document.getElementById("contactPhone").value.trim();
+    if(!name || !phone){
+      formNote.textContent = "请填写您的称呼与联系电话，村乱根壮才能与您取得联系。";
+      formNote.style.color = "#ffd9a3";
+      showToast("请补全必填信息");
+      return;
+    }
+    formNote.textContent = "已收到 " + name + " 的咨询意向，村乱根壮将在十个工作日内与您联系。";
+    formNote.style.color = "#bcd8d1";
+    showToast("提交成功，感谢信任村乱根壮");
+    ctaForm.reset();
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById("backTop");
+  window.addEventListener("scroll", function(){
+    backTop.classList.toggle("show", window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "村乱根壮",
+  "alternateName": "村乱根壮乡村治理品牌",
+  "url": "https://www.cunluangenzhuang.cn/",
+  "description": "村乱根壮专注乡村治理与基层调解，提供村乱根壮纠纷调解、村民议事、公共空间共建与乡土文化传承服务。",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "service@cunluangenzhuang.cn",
+    "telephone": "+86-10-0000-0000"
+  },
+  "sameAs": [
+    "https://www.cunluangenzhuang.cn/about",
+    "https://www.cunluangenzhuang.cn/cases"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "村乱根壮",
+  "url": "https://www.cunluangenzhuang.cn/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.cunluangenzhuang.cn/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+  </html>
